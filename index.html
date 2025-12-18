@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exeter Grounds Maintenance | BigChange Strategic Proposal</title>
+    <meta name="description" content="A tailored proposal for Exeter Grounds Maintenance outlining the business case for consolidating paper systems and WhatsApp into the BigChange platform.">
+    
+    <style>
+        :root {
+            --bc-energy-blue: #0072CE;
+            --bc-navy: #0A2240;
+            --bc-green: #28E289;
+            --bc-orange: #FF6B00;
+            --bc-light-grey: #F4F4F4;
+            --bc-charcoal: #282922;
+            --bc-white: #FFFFFF;
+            --spacing-1: 0.25rem; --spacing-2: 0.5rem; --spacing-4: 1rem;
+            --spacing-6: 1.5rem; --spacing-8: 2rem; --spacing-12: 3rem; --spacing-16: 4rem;
+            --border-radius: 0.75rem;
+            --box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+            --transition-speed: 0.3s;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bc-white);
+            color: var(--bc-charcoal);
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+        section { padding: var(--spacing-16) 0; }
+        h1, h2, h3, h4 { color: var(--bc-navy); line-height: 1.2; margin-bottom: var(--spacing-4); }
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        h3 { font-size: 1.5rem; }
+        a { color: var(--bc-energy-blue); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        
+        .section-title { text-align: center; margin-bottom: var(--spacing-12); }
+
+        /* Hero Section */
+        #hero {
+            background-color: var(--bc-navy);
+            color: var(--bc-white);
+            padding: var(--spacing-16) 0;
+            text-align: center;
+        }
+        #hero h1, #hero p { color: var(--bc-white); }
+        #hero .subhead { font-size: 1.25rem; max-width: 800px; margin: 1rem auto 2rem; opacity: 0.9; }
+        .cta-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+        .btn {
+            display: inline-block; padding: 0.8rem 1.8rem; border-radius: var(--border-radius);
+            font-weight: 700; text-decoration: none; transition: all var(--transition-speed);
+            border: 2px solid transparent; cursor: pointer; font-size: 1rem;
+        }
+        .btn-orange { background-color: var(--bc-orange); color: var(--bc-white); }
+        .btn-secondary { background-color: transparent; color: var(--bc-white); border-color: var(--bc-white); }
+        .btn-secondary:hover { background-color: var(--bc-white); color: var(--bc-navy); }
+
+        /* Current -> Future Section */
+        .infographic-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+        .state-card { background-color: var(--bc-light-grey); padding: 2rem; border-radius: var(--border-radius); }
+        .state-card h3 { display: flex; align-items: center; gap: 1rem; }
+        .state-card ul { list-style: none; margin-top: 1.5rem; }
+        .state-card li { padding-left: 2rem; position: relative; margin-bottom: 1rem; }
+        .state-card li::before { content: ''; position: absolute; left: 0; top: 5px; width: 20px; height: 20px; border-radius: 50%; }
+        .state-card.current li::before { background-color: var(--bc-orange); }
+        .state-card.future li::before { background-color: var(--bc-green); }
+
+        /* Timeline */
+        .timeline { position: relative; max-width: 800px; margin: 0 auto; }
+        .timeline::after { content: ''; position: absolute; width: 4px; background-color: var(--bc-energy-blue); top: 0; bottom: 0; left: 24px; }
+        .timeline-item { padding: 10px 40px; position: relative; width: 100%; }
+        .timeline-item::after { content: ''; position: absolute; width: 20px; height: 20px; left: 15px; background-color: var(--bc-white); border: 4px solid var(--bc-orange); top: 24px; border-radius: 50%; z-index: 1; }
+        .timeline-content { padding: 20px 30px; background-color: var(--bc-light-grey); border-radius: 6px; }
+
+        /* Pricing Section */
+        .proposal-wrapper { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 2rem; }
+        .proposal-card { background-color: var(--bc-white); border-radius: var(--border-radius); padding: 2rem; box-shadow: var(--box-shadow); border: 3px solid transparent; text-align: center; width: 100%; max-width: 500px; }
+        .proposal-card.deal { border-color: var(--bc-energy-blue); transform: scale(1.05); }
+        .savings-tag { background-color: #dcfce7; color: #166534; font-weight: 700; padding: 0.25rem 1rem; border-radius: 999px; display: inline-block; }
+
+        @media (max-width: 768px) { .infographic-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <main>
+        <section id="hero">
+            <div class="container">
+                <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem;">
+                    <img src="https://i.postimg.cc/ydbgqXFm/Big-Change-White.png" alt="BigChange Logo" style="height: 54px;">
+                </div>
+                <h1>Consolidating Operations for Exeter Grounds Maintenance</h1>
+                <p class="subhead">Transition from paper job sheets and whiteboard silos to a single, unified operational platform. Designed specifically for your field crew and back-office needs.</p>
+                <div class="cta-buttons">
+                    <a href="https://app.fireflies.ai/view/BigChange-Exeter-Grounds-Maintenance::01KC8ZN2QHXX4YM1QAJPKPDVB3" target="_blank" class="btn btn-orange">Watch Discovery Call</a>
+                    <a href="#deal" class="btn btn-secondary">View Pricing</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="current-future">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Current State vs. Future State</h2>
+                    <p>Moving from fragmented manual processes to a streamlined digital operation.</p>
+                </div>
+                <div class="infographic-grid">
+                    <div class="state-card current">
+                        <h3>Current Challenges</h3>
+                        <ul>
+                            <li><strong>Paper & WhatsApp:</strong> Reliance on paper job sheets and WhatsApp messages that can be easily lost once invoiced.</li>
+                            <li><strong>Onboarding Hindrance:</strong> New staff struggle to navigate local streets or understand site-specific tasks without a digital guide.</li>
+                            <li><strong>Whiteboard Scheduling:</strong> Managing 8 weeks of rotating work for three vans on physical boards in the office.</li>
+                            <li><strong>Compliance Gaps:</strong> Vehicle checks and risk assessments are frequently forgotten or applied inconsistently.</li>
+                        </ul>
+                    </div>
+                    <div class="state-card future">
+                        <h3>BigChange Solution</h3>
+                        <ul>
+                            <li><strong>Mobile App for Field Staff:</strong> Workers can see daily job lists, job locations with maps, tasks to perform, capture photos, and view notes from previous visits.</li>
+                            <li><strong>Digital Scheduling & Optimization:</strong> Replaces whiteboards with drag-and-drop planning, advanced recurring job scheduling, and route optimization.</li>
+                            <li><strong>Digital Job Sheets & Instant Invoicing:</strong> Photos, risk assessments, and completion notes captured digitally in the field for faster, more accurate invoicing.</li>
+                            <li><strong>Xero Integration:</strong> Two-way, real-time integration eliminates double entry and instantly reflects payment status across systems.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="implementation">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Your Roadmap to Success</h2>
+                    <p>A dedicated plan to move Exeter Grounds Maintenance from paper to digital excellence. The implementation timeline is typically 8-12 weeks.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span style="font-weight:bold; color:var(--bc-orange);">Phase 1</span>
+                            <h3>Project Initiation</h3>
+                            <p>Map the 'Golden Thread' from quote to invoice with BigChange's dedicated Implementation team.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span style="font-weight:bold; color:var(--bc-orange);">Phase 2</span>
+                            <h3>Data Migration</h3>
+                            <p>Extract and import clean customer and site data from Xero into your new centralised CRM and Job Management tool.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span style="font-weight:bold; color:var(--bc-orange);">Phase 3</span>
+                            <h3>System Build</h3>
+                            <p>Configuration of your bespoke ground maintenance job sheets, mandatory vehicle checks, and optimized schedules.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <span style="font-weight:bold; color:var(--bc-orange);">Phase 4</span>
+                            <h3>Structured Onboarding</h3>
+                            <p>32 hours of onboarding support throughout and unlimited access to BigChange University.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="deal" style="background-color: var(--bc-light-grey);">
+            <div class="container">
+                <div class="section-title">
+                    <h2>BigChange Pricing</h2>
+                    <p>Transparent pricing structures tailored for Exeter Grounds Maintenance.</p>
+                </div>
+                <div class="proposal-wrapper">
+                    <div class="proposal-card">
+                        <h3>12-Month Offer</h3>
+                        <p>Standard term with comprehensive digital transformation features.</p>
+                        <div style="font-size: 2.2rem; font-weight: 800; color: var(--bc-navy); margin: 20px 0;">£452.80 / mo</div>
+                        <ul style="text-align: left; margin-bottom: 30px; list-style: none; font-size: 0.95rem;">
+                            <li>✅ 4x Standard Licenses (£79.95 each) </li>
+                            <li>✅ Xero 2-Way Integration (£0.00) </li>
+                            <li>🛠️ Support Package: <strong>£133.00 / mo</strong></li>
+                            <li>📍 Real-time Vehicle Tracking</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary" style="border-color: var(--bc-navy); color: var(--bc-navy);">Enquire Now</a>
+                    </div>
+
+                    <div class="proposal-card deal">
+                        <div class="savings-tag">Best Value Partnership</div>
+                        <h3>36-Month Offer</h3>
+                        <p>Long-term partnership with full implementation fee waivers.</p>
+                        <div style="font-size: 2.2rem; font-weight: 800; color: var(--bc-navy); margin: 20px 0;">£319.80 / mo</div>
+                        <ul style="text-align: left; margin-bottom: 30px; list-style: none; font-size: 0.95rem;">
+                            <li>✅ 4x Standard Licenses (£79.95 each) </li>
+                            <li>✅ Xero 2-Way Integration (£0.00) </li>
+                            <li>🎁 Support Package: <strong>£0.00 / mo</strong> </li>
+                            <li>📍 Tablets & Hardwired Tracking Options </li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Accept 36-Month Deal</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer style="background-color: var(--bc-navy); color: white; padding: 60px 0; text-align: center;">
+            <p>&copy; 2025 BigChange. Prepared specifically for Exeter Grounds Maintenance.</p>
+            <p style="opacity: 0.7; margin-top: 20px;">Next Step: Follow-up Call 10:00 AM This Friday </p>
+        </footer>
+    </main>
+</body>
+</html>
